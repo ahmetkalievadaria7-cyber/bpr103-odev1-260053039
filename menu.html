@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menü – InvictusGo</title>
+        <link rel="icon" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-cubuk">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="InvictusGo logosu">
+            <span>InvictusGo</span>
+        </a>
+        <button type="button" class="tema-butonu">Koyu tema</button>
+        <button type="button" class="menu-butonu">☰ Sayfalar</button>
+        <nav class="gezinme">
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html" class="aktif">Menü (<span class="sepet-adedi">0</span>)</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="kapsayici">
+        <h1>Menümüz</h1>
+
+        <div class="menu-duzeni">
+            <section>
+                <h2>Ürünler</h2>
+
+                <div class="filtreler">
+                    <button type="button" class="filtre-butonu" data-kategori="tumu">Tümü</button>
+                    <button type="button" class="filtre-butonu" data-kategori="kahve">Kahve</button>
+                    <button type="button" class="filtre-butonu" data-kategori="cay">Çay</button>
+                    <button type="button" class="filtre-butonu" data-kategori="tatli">Tatlı</button>
+                    <button type="button" class="filtre-butonu" data-kategori="atistirmalik">Atıştırmalık</button>
+                    <button type="button" class="vejetaryen-butonu">Yalnızca vejetaryen</button>
+                </div>
+
+                <label for="arama-kutusu">Menüde ara</label>
+                <input type="search" id="arama-kutusu" class="arama-kutusu">
+
+                <p class="menu-ozeti"></p>
+                <div class="urun-listesi"></div>
+            </section>
+
+            <aside class="sepet">
+                <h2>Sepetim</h2>
+                <ul class="sepet-listesi"></ul>
+                <p class="sepet-uyari"></p>
+                <p class="sepet-toplam"></p>
+                <button type="button" class="buton sepeti-bosalt">Sepeti boşalt</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="alt-bilgi">
+        <p>Adres: Kleopatra Plajı, Saray Mah., Alanya / Antalya</p>
+        <p>Çalışma saatleri: Her gün 08.00 – 23.00</p>
+        <p>BPR103 Ödev 1 | Dariya Akhmetkaliyeva | 260053039</p>
+    </footer>
+
+    <script type="module" src="js/menu.js"></script>
+</body>
+</html>
