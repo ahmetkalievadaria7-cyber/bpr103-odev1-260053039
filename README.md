@@ -53,3 +53,4 @@ Telefon:
 - ekip-1.jpg: Pexels — [link], Pexels Lisansı
 - ekip-2.jpg: Pexels, Idriss Belhamadia — https://www.pexels.com/photo/smiling-man-in-apron-15654482/, Pexels Lisansı
 - ekip-3.jpg: Pexels, Ketut Subiyanto — https://www.pexels.com/photo/4349816/, Pexels Lisansı
+- Projede Claude (yapay zekâ) yardımı alındı; ayrıntılar raporun "Yapay Zekâ Kullanım Beyanı" bölümündedir.
