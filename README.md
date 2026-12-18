@@ -17,15 +17,6 @@
 
 InvictusGo, Alanya'da Kleopatra Plajı yakınında bir kafe ve fırındır. Özel kahveler, çaylar, taze tatlılar ve atıştırmalıklar sunar. Kurucumuz Kerem aşkta 47 kez yenildi ama kahvede yenilmez; adımız da buradan geliyor.
 
-## Ekran görüntüleri
-
-Geniş ekran:
-
-![Ana sayfa geniş ekran](ekran-goruntuleri/anasayfa-genis.png)
-
-Telefon:
-
-![Ana sayfa telefon](ekran-goruntuleri/anasayfa-telefon.png)
 
 ## Özellikler
 
@@ -50,7 +41,7 @@ Telefon:
 
 - Yazı tipleri: Playfair Display ve Nunito — Google Fonts (https://fonts.google.com), SIL Open Font License
 - Logo, menü görselleri, karşılama arka planı ve galeri görselleri: yapay zekâ ile oluşturuldu (gemini)
-- ekip-1.jpg: Pexels — [link], Pexels Lisansı
+- ekip-1.jpg: Pexels ,Pexels Lisansı
 - ekip-2.jpg: Pexels, Idriss Belhamadia — https://www.pexels.com/photo/smiling-man-in-apron-15654482/, Pexels Lisansı
 - ekip-3.jpg: Pexels, Ketut Subiyanto — https://www.pexels.com/photo/4349816/, Pexels Lisansı
 - Projede Claude (yapay zekâ) yardımı alındı; ayrıntılar raporun "Yapay Zekâ Kullanım Beyanı" bölümündedir.
